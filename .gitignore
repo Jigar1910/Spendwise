@@ -1,0 +1,25 @@
+# Private, never upload
+google-services.json
+local.properties
+keystore.properties
+*.jks
+*.keystore
+CLAUDE.md
+
+# Exports and copies
+*.apk
+*.aab
+*.zip
+*.csv
+*.pdf
+
+# Made by Android Studio
+.gradle/
+.idea/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.DS_Store
