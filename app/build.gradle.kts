@@ -7,7 +7,7 @@ plugins {
 
 // true: Run installs a second, empty Spendwise next to the real one. Used for the demo video.
 // false: Run updates the real app, as always.
-val demo = true
+val demo = false
 
 // Firebase needs the name of the second app too, so its settings file is copied with that name
 val demoSettings = file("src/debug/google-services.json")
